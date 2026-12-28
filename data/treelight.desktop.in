@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=TreeLight
+GenericName=Disk Space Analyzer
+Comment=See what is filling your drives, as a folder tree and treemap
+Exec="@CMAKE_INSTALL_PREFIX@/bin/treelight" %f
+Icon=treelight
+Terminal=false
+Categories=Qt;KDE;System;Filesystem;
+MimeType=inode/directory;
+Keywords=disk;usage;space;wiztree;treemap;filelight;
