@@ -4,6 +4,8 @@ A disk space analyzer for Linux with the layout of WizTree: folder tree with
 "% of parent" bars, file type list, cushion treemap, and a largest-files view
 with search. Inspired by Filelight; it is a separate program and shares no code.
 
+![TreeLight scanning /usr](docs/screenshot.png)
+
 ## Build and install (no root needed)
 
     cmake -S . -B build -DCMAKE_INSTALL_PREFIX="$HOME/.local"
